@@ -1,0 +1,115 @@
+ROOT                                help/html-redirect/concepts/Configuration-Tool-Overview.html
+ERROR                               help/concepts/No-Help-Available.html
+
+# Help > About Config Tool
+AboutBox                            help/html-redirect/references/Config-Tool-Info.html
+ActionLogic                         help/html-redirect/references/Action-Logic.html
+AddCommsDevice                      help/html-redirect/tasks/Add-Comms-Device.html
+AddFieldChannels                    help/html-redirect/tasks/Add-Field-Device-Channel.html
+AddFieldDevice                      help/html-redirect/tasks/Add-Field-Device.html
+AddFieldProtocol                    help/html-redirect/tasks/Add-Field-Device-Protocol.html
+AddScadaProtocol                    help/html-redirect/tasks/Add-SCADA-Protocol.html
+AnaloguePoint                       help/html-redirect/tasks/Add-Virtual-Point-Analogue.html
+
+BatteryTestLogic                    help/html-redirect/references/Battery-Test-Logic.html
+
+CANModuleManagePage                 help/html-redirect/references/Module.html
+ChangeOverLogic                     help/html-redirect/references/Change-Over-Logic.html
+ChannelDiagnostic                   help/html-redirect/references/Channels-Raw-Value.html
+ChannelManageModel                  help/html-redirect/references/View-Channel-Details.html
+CommsDeviceManagerImpl              help/html-redirect/references/Comms-Devices.html
+ConfigurationRoot                   help/html-redirect/concepts/Configuration-page.html
+ConfigureSystemPort                 help/html-redirect/tasks/Configure-System-Port.html
+ControlLogicManagePage              help/html-redirect/references/Control-Logic.html
+ControlLogicWizard                  help/html-redirect/tasks/Add-Control-Logic.html
+
+DeleteFieldChannel                  help/html-redirect/tasks/Remove-Field-Device-Channel.html
+DigitalControlLogic                 help/html-redirect/references/Digital-Control-Logic.html
+DigitalOutputLogic                  help/html-redirect/references/Digital-Control-Logic.html
+DNP3PointBulkAddDialog              help/html-redirect/tasks/Bulk-Add.html
+DNP3PointBulkEditDialog             help/html-redirect/references/Edit-DNP3-Points-Multiple.html
+DNP3PointEditDialog                 help/html-redirect/references/Edit-DNP3-Point-Single.html
+DNP3PointsPage                      help/html-redirect/references/DNP3-IO-Map.html
+DummySwitchLogic                    help/html-redirect/references/Dummy-Switch-Logic.html
+
+ExternalFPILogic                    help/html-redirect/references/External-FPI-Logic.html
+
+FanTestLogic                        help/html-redirect/references/Fan-Test-Logic.html
+FieldDeviceIoMapPage                help/html-redirect/references/Modbus-IO-Map.html
+FieldDeviceManagePage               help/html-redirect/references/Field-Devices.html
+FirmwareUpgradePage                 help/html-redirect/concepts/Utilities.html
+FPIResetLogic                       help/html-redirect/references/FPI-Reset-Logic.html
+FPITestLogic                        help/html-redirect/references/FPI-Test-Logic.html
+
+GeneralConfigPage                   help/html-redirect/references/General.html
+GprsView                            help/html-redirect/references/GPRS-Modem-page.html
+
+InfoDialog                          help/html-redirect/references/View-Channel-Details.html
+
+LocalRemoteLogic                    help/html-redirect/references/OffLocalRemote-Logic.html
+LogicGate                           help/html-redirect/references/Logic-Gate-Logic.html
+LogListPanel                        help/html-redirect/concepts/Realtime-Monitor.html
+
+MainPanel                           help/html-redirect/concepts/Configuration-Tool-Overview.html
+MinMaxAvgLogic                      help/html-redirect/references/Min-Max-Avg-Logic.html
+MiscConfigPage                      help/html-redirect/references/Misc.html
+MMB                                 help/html-redirect/references/Modbus-page.html
+MMBChannelPage                      help/html-redirect/references/Modbus-Channel-page.html
+MMBSessionPage                      help/html-redirect/references/Modbus-Session-page.html
+ModemView                           help/html-redirect/references/PSTN-Modem-page.html
+ModuleDSM                           help/html-redirect/references/Dual-Switch-Module.html
+ModuleFPM                           help/html-redirect/references/Fault-Passage-Module.html
+ModuleHMI                           help/html-redirect/references/Human-Machine-Interface.html
+ModuleInfoDialog                    help/html-redirect/references/Module-Info.html
+ModuleInfoPage                      help/html-redirect/references/Module-Monitor.html
+ModuleIOM                           help/html-redirect/references/Input-Output-Module.html
+ModuleMCM                           help/html-redirect/references/Main-Control-Module.html
+ModulePSM                           help/html-redirect/references/Power-Supply-Module.html
+ModuleSCM                           help/html-redirect/references/Switch-Controller-Module.html
+ModuleWizard                        help/html-redirect/tasks/Add-Module.html
+
+NewConfigFromScratchWizard          help/html-redirect/tasks/New-Config-File-Scratch.html
+NewConfigFromTemplWizard            help/html-redirect/tasks/New-Config-File-Template.html
+
+PaknetView                          help/html-redirect/references/Paknet-Modem-page.html
+PLTULogic                           help/html-redirect/references/PLTU-Logic.html
+PointStatusPage                     help/html-redirect/references/Config-Tool.html
+PortsManagerPage                    help/html-redirect/references/Ports.html
+PreferenceDialog                    help/html-redirect/references/Preferences.html
+ProtocolPointData                   help/html-redirect/references/Protocol-Points-Monitor.html
+PseudoBinaryPoint                   help/html-redirect/tasks/Add-Virtual-Point-Binary.html
+PseudoClock                         help/html-redirect/references/Pseudo-Clock-Logic.html
+PseudoCounterPointImpl              help/html-redirect/references/Edit-Virtual-Point-Counter.html
+PseudoDoubleBinaryPoint             help/html-redirect/tasks/Add-Virtual-Point-Double-Binary.html
+PseudoDoubleBinaryPointImpl         help/html-redirect/references/Edit-Virtual-Point-Double-Binary.html
+
+RTMonitorRootPage                   help/html-redirect/references/RTU-Overview.html
+RTUController                       help/html-redirect/references/RTU-Info.html
+RTUDateTimeSettingDialog            help/html-redirect/references/Change-Date.html
+RTUSysLogViewer                     help/html-redirect/references/View-System-Logs.html
+
+ScadaProtocolManagerImpl            help/html-redirect/references/SCADA-Protocol.html
+SDNP3                               help/html-redirect/references/DNP3-page.html
+SDNP3ChannelPage                    help/html-redirect/references/Channel-TCP-page.html
+SDNP3CounterPoint                   help/html-redirect/tasks/Add-SCADA-Point-Counter.html
+SDNP3CounterPoint                   help/html-redirect/tasks/Add-SCADA-Point-Counter.html
+SDNP3InputPoint                     help/html-redirect/tasks/Add-SCADA-Point-Input.html
+SDNP3OutputPoint                    help/html-redirect/tasks/Add-SCADA-Point-Output.html
+SDNP3SessionPage                    help/html-redirect/references/DNP3-Session-page.html
+SectionaliserLogic                  help/html-redirect/references/Sectionaliser-Logic.html
+StdAnaloguePointImpl                help/html-redirect/references/Edit-Virtual-Point-Analogue.html
+StdBinaryPointImpl                  help/html-redirect/references/Edit-Virtual-Point-Binary.html
+StdCounterPoint                     help/html-redirect/tasks/Add-Virtual-Point-Counter.html
+StdCounterPointImpl                 help/html-redirect/references/Edit-Virtual-Point-Counter.html
+StdDoubleBinaryPointImpl            help/html-redirect/references/Edit-Virtual-Point-Double-Binary.html
+SwitchGearLogic                     help/html-redirect/references/Switchgear-Logic.html
+
+TestPage                            help/html-redirect/references/Test-page.html
+ThresholdLogic                      help/html-redirect/references/Threshold-Control-Logic.html
+
+UserAccountManagePage               help/html-redirect/references/User-Accounts.html
+
+VirtualPointData                    help/html-redirect/references/Virtual-Points-Monitor.html
+VirtualPointDiagnostic              help/html-redirect/references/Virtual-Points-Value.html
+VirtualPointsPage                   help/html-redirect/references/Virtual-Points.html
+
